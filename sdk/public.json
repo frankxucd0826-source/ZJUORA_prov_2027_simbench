@@ -1,0 +1,25 @@
+{
+  "edition": "2027-8a3e9922434d351c",
+  "files": {
+    "Measure.cmd": "0dbc7184292ef8bd7d5f32e8035fe8ab838d64abd84bc21d2e7b3adaefdc1442",
+    "Meter.cmd": "8bdf12cf9c207946cbc06fe58c9db414b698d612c32001e4530f67d2d5e7e78a",
+    "Practice.cmd": "a62e3c3050b4012b178bc00d47664fa3ba16b1157a7421872ef1c289400a8a96",
+    "README.md": "5d1ed3f2acb1f5d7c68fe9dfd9aabedbe301a72bcdfdafd0f1a52f88946ffb2e",
+    "Verify.cmd": "6eb087301ce39a60b073312230c34c45158fbf11b6b5f5270842c147b4023935",
+    "core/Benchmark/public/auv27.py": "ff5a8c83894f190b2df0fbc954f88272a01c07efde99f6129c91c2a391006094",
+    "core/Benchmark/public/measure_policy.py": "8e44ca303971d79f96a43bc9062f6e1b48cb7fdf0a4ddcbd1bcda6f57e53895a",
+    "core/Benchmark/public/meter.py": "5636b97750a29ab4151bbc00af18746c2c0c2ad910947ce75721058e55df1df9",
+    "core/Benchmark/public/participant.py": "1a29b8b206a683955ffdcee0e4615c234f672c63aa66fddc020b98fc2b42008b",
+    "core/Benchmark/public/poolscore.py": "a905ac194640324c07fc94996ac3dbec118c3d5dbd4ca718f56bcfa43c0edea7",
+    "core/Benchmark/public/计分方法.md": "932f312306a0c56bb5df5ffcf3b8f69e49589fe6d12569831f95cdcc54d6303f",
+    "practice.py": "0cfa9d4001e8acdd9587763347a5292c8ce665ee32a155244c1fbad49d942535",
+    "starter/policy/entry.py": "6ab53576c45b9851db71d2af27edd488df97942a92a1a70c3ef735ea41c6b63d",
+    "starter/transfer.json": "b8ff57f24fc6eff7799c19ce4a610a2cc64fb6f19c470cf6f439d854c3393ce7",
+    "verify.py": "0db0dc5675aeae06a74b82bc9859fad555c56c8a5716d30cc4c239f72dd72c94",
+    "voyage/policy/entry.py": "eeb7200a534fd2c80fac2727ee7e27b4b686d7047789fc528d71b9bd8d621344",
+    "voyage/transfer.json": "1d3a56299c3752df0d1d0b3319688e33972edf2894600ca3730801180c62a1eb",
+    "公开基准/score.html": "d1bfbd40c423aecc27a7bd418e9286315dbb4f03855e7ffc652d4c14afd1057b",
+    "公开基准/score.json": "c0506ccab5019322f3147c21d52afe48dec4c176af6cae944ecef1f0aef7e020",
+    "计量端说明.md": "aee1eb11130c088f78d290d7e06c5168b2f3d155529cabdafbe8c9be9967fa57"
+  }
+}

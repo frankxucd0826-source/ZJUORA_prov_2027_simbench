@@ -1,0 +1,10 @@
+/sdk/runtime/
+/sdk/core/Software/
+/sdk/core/Benchmark/judge/
+/sdk/engine.json
+__pycache__/
+*.pyc
+*.log
+*.zip
+/sdk/results*/
+/sdk/runs*/
