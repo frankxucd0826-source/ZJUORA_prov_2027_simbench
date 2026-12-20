@@ -60,6 +60,7 @@ class Command:
     grip:int=0
     magnet:bool=False
     enabled:bool=True
+    sway:float=0.   # FRD right, same normalized side stick as ROV. A5 has no lateral thruster.
     @classmethod
     def end(cls):return cls(0.,0.,0.,enabled=False)
 
