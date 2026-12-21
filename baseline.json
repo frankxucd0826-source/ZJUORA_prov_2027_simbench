@@ -1,18 +1,18 @@
 {
   "algorithm": "simalgobase1219",
-  "edition": "2027-752c976d1d2edd42",
+  "edition": "2027-f99345fc5d20bd90",
   "maximum": 100,
   "private": {
     "cases": 16,
-    "total": 17.8124
+    "total": 20.3147
   },
   "public": {
     "cases": 256,
-    "total": 19.3605
+    "total": 20.2344
   },
   "ranking": "private",
   "release": "261219",
   "scoring": "2027.2",
   "simbenchmark": "ZJUORA_prov_2027_simbench",
-  "submission": "4e8484ea02cb348c48ae59d7009a1edadbd7561d342f5ba9908dcd3f8af14edb"
+  "submission": "6f90dfdb2095d9317576f38ae92d6ed80364b12c0d1ce3d9334ad24a0a227f9f"
 }
